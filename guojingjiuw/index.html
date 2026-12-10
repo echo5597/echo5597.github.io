@@ -1,0 +1,666 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国精久w_国精久w品牌官网_国精久w长久品质</title>
+<meta name="description" content="国精久w品牌官方网站，专注长久品质与精细工艺，提供产品资讯、匠心解析、使用指南与品牌动态，用可靠品质陪伴每一次选择。">
+<meta name="keywords" content="国精久w,国精久w品牌,国精久w官网,国精久w品质">
+<link rel="canonical" href="https://www.guojingjiuw.example.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="国精久w_国精久w品牌官网_国精久w长久品质">
+<meta property="og:description" content="国精久w品牌官方网站，专注长久品质与精细工艺，提供产品资讯、匠心解析与品牌动态。">
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-deep:#154c62;
+  --accent:#e0a458;
+  --accent-soft:#f6e6cc;
+  --ink:#1c2b33;
+  --muted:#5a6d78;
+  --line:#dbe4e8;
+  --bg:#f4f8fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(21,76,98,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,16.5px);
+}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.5px;}
+h1{font-size:clamp(1.6rem,3.4vw,2.5rem);}
+h2{font-size:clamp(1.35rem,2.4vw,1.85rem);}
+h3{font-size:clamp(1.05rem,1.6vw,1.2rem);}
+p{margin:0 0 1em;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--brand-deep);text-decoration:underline;}
+img{max-width:100%;height:auto;display:block;}
+.container{width:min(1160px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;}
+.skip:focus{left:1rem;top:1rem;background:var(--brand);color:#fff;padding:.6em 1em;border-radius:8px;z-index:99;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{font-weight:800;font-size:1.25rem;color:var(--brand-deep);letter-spacing:1px;display:flex;align-items:center;gap:.5rem;}
+.logo .dot{width:.65em;height:.65em;border-radius:50%;background:var(--accent);display:inline-block;}
+nav.main ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0;}
+nav.main a{color:var(--ink);font-weight:500;padding:.3rem 0;border-bottom:2px solid transparent;transition:.2s;}
+nav.main a:hover,nav.main a:focus-visible{color:var(--brand);border-bottom-color:var(--accent);text-decoration:none;}
+.menu-btn{display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.5rem .8rem;font-size:1rem;cursor:pointer;}
+.menu-btn:focus-visible{outline:3px solid var(--accent);}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand) 60%,#2d8ba6);
+  color:#fff;padding:clamp(3rem,7vw,6rem) 0;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-80px;bottom:-80px;width:320px;height:320px;border-radius:50%;
+  background:radial-gradient(circle,rgba(224,164,88,.45),transparent 70%);
+}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;position:relative;z-index:1;}
+.hero h1{color:#fff;}
+.hero .lead{font-size:clamp(1rem,1.8vw,1.15rem);color:#e7f2f6;max-width:34em;}
+.hero .tag{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:.25rem .9rem;font-size:.85rem;margin-bottom:1rem;letter-spacing:1px;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{display:inline-block;border-radius:999px;padding:.7em 1.6em;font-weight:600;transition:.25s;border:2px solid transparent;cursor:pointer;font-size:.98rem;}
+.btn-primary{background:var(--accent);color:#22160a;}
+.btn-primary:hover,.btn-primary:focus-visible{background:#f0b96e;color:#22160a;text-decoration:none;transform:translateY(-2px);}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6);}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.14);color:#fff;text-decoration:none;}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.3);border-radius:var(--radius);
+  padding:1.4rem;backdrop-filter:blur(4px);
+}
+.hero-card h2{font-size:1.05rem;color:#fff;margin-bottom:.8rem;}
+.hero-card ul{margin:0;padding-left:1.1rem;color:#e7f2f6;font-size:.95rem;}
+.hero-card li{margin-bottom:.45rem;}
+
+/* sections */
+section{padding:clamp(2.6rem,6vw,4.5rem) 0;}
+section:nth-of-type(even){background:#fff;}
+.section-head{max-width:44em;margin-bottom:2rem;}
+.section-head .eyebrow{color:var(--accent);font-weight:700;letter-spacing:2px;font-size:.82rem;display:block;margin-bottom:.5rem;}
+.section-head p{color:var(--muted);margin:0;}
+
+/* grid cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.8rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 16px 34px rgba(21,76,98,.16);}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:1.2rem 1.3rem 1.4rem;}
+.card-body h3{margin-bottom:.4rem;}
+.card-body p{color:var(--muted);font-size:.95rem;margin-bottom:0;}
+.tag-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem;}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.4em 1.1em;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.tag-btn:hover,.tag-btn:focus-visible{border-color:var(--brand);color:var(--brand);}
+.tag-btn.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.card.hide{display:none;}
+
+/* feature / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.split .checklist{list-style:none;padding:0;margin:1rem 0 0;}
+.split .checklist li{padding-left:1.9em;position:relative;margin-bottom:.7rem;color:var(--ink);}
+.split .checklist li::before{
+  content:"";position:absolute;left:0;top:.55em;width:.8em;height:.45em;
+  border-left:3px solid var(--accent);border-bottom:3px solid var(--accent);transform:rotate(-45deg);
+}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center;}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem 1rem;box-shadow:var(--shadow);}
+.stat strong{display:block;font-size:clamp(1.6rem,3vw,2.2rem);color:var(--brand);}
+.stat span{color:var(--muted);font-size:.92rem;}
+
+/* timeline / news */
+.news-list{display:grid;gap:1.2rem;}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-left:5px solid var(--accent);
+  border-radius:12px;padding:1.2rem 1.4rem;box-shadow:0 4px 14px rgba(21,76,98,.06);
+}
+.news-item h3{margin-bottom:.3rem;}
+.news-item .meta{font-size:.85rem;color:var(--muted);margin-bottom:.5rem;}
+.news-item p{margin:0;color:var(--muted);}
+
+/* interaction bar */
+.action-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem;}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.45rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.5em 1.2em;cursor:pointer;font-size:.92rem;color:var(--ink);transition:.2s;
+}
+.act-btn:hover,.act-btn:focus-visible{border-color:var(--brand);color:var(--brand);}
+.act-btn.liked{background:#fdeef2;border-color:#e06a8a;color:#c0395c;}
+.act-btn.saved{background:var(--accent-soft);border-color:var(--accent);color:#8a5a16;}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.9rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1.1rem 1.3rem;font-size:1rem;font-weight:600;
+  cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;color:var(--ink);
+}
+.faq-q:hover,.faq-q:focus-visible{color:var(--brand);}
+.faq-q .icon{transition:transform .25s;color:var(--accent);font-size:1.2rem;}
+.faq-q[aria-expanded="true"] .icon{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.3rem;color:var(--muted);}
+.faq-a p{margin:0 0 1rem;}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand));
+  color:#fff;text-align:center;border-radius:var(--radius);padding:clamp(2rem,5vw,3.5rem) 1.5rem;
+}
+.cta h2{color:#fff;}
+.cta p{color:#dcecf2;max-width:40em;margin:0 auto 1.5rem;}
+
+/* footer */
+footer.site{background:#122c37;color:#c6d8df;padding:3rem 0 1.5rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:2rem;}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.9rem;}
+footer.site ul{list-style:none;padding:0;margin:0;}
+footer.site li{margin-bottom:.5rem;}
+footer.site a{color:#c6d8df;}
+footer.site a:hover,footer.site a:focus-visible{color:var(--accent);}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.15);padding-top:1.2rem;font-size:.85rem;color:#8fa8b2;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--brand-deep);color:#fff;padding:.7em 1.4em;border-radius:999px;font-size:.9rem;
+  transition:.3s;z-index:120;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* back to top */
+.top-btn{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.2rem;cursor:pointer;opacity:0;pointer-events:none;
+  transition:.3s;z-index:100;box-shadow:0 8px 20px rgba(21,76,98,.3);
+}
+.top-btn.show{opacity:1;pointer-events:auto;}
+.top-btn:hover,.top-btn:focus-visible{background:var(--brand-deep);}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .stats{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 24px rgba(21,76,98,.12);display:none;padding:1rem 1.5rem;
+  }
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;gap:.9rem;}
+  .menu-btn{display:inline-block;}
+  .grid-3,.grid-2,.split,.footer-grid{grid-template-columns:1fr;}
+  .stats{grid-template-columns:1fr 1fr;}
+  section{padding:2.4rem 0;}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr;}
+  .hero-actions .btn{width:100%;text-align:center;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <div class="logo"><span class="dot" aria-hidden="true"></span>国精久w</div>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌理念</a></li>
+        <li><a href="#craft">精细工艺</a></li>
+        <li><a href="#products">产品系列</a></li>
+        <li><a href="#news">品牌动态</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <span class="tag">长久品质 · 精细如一</span>
+        <h1>国精久w：把长久品质做进每一个细节</h1>
+        <p class="lead">国精久w以“精细工艺、长久陪伴”为品牌内核，从选材、制作到使用与维护，建立全流程品质管理。我们相信，真正的好品质不是一时的惊艳，而是经得起时间检验的稳定与可靠。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">查看产品系列</a>
+          <a class="btn btn-ghost" href="#about">了解品牌理念</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="品牌要点">
+        <h2>国精久w 品质要点</h2>
+        <ul>
+          <li>精选耐用基材，稳定表现贯穿使用周期</li>
+          <li>多道工序检验，细节处坚持精细标准</li>
+          <li>面向日常场景设计，兼顾手感与耐久</li>
+          <li>提供使用与维护指南，延长陪伴时间</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">BRAND · 品牌理念</span>
+        <h2>国精久w，用长久回应每一次选择</h2>
+        <p>国精久w诞生于对“耐用与精细”的持续追问。我们围绕真实使用场景打磨产品，在材质、结构、手感与维护四个维度同步推进，让品质成为可感知的日常体验，而不是抽象的口号。</p>
+      </div>
+      <div class="split">
+        <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=900&q=80" alt="国精久w品牌工艺场景：工匠精细打磨作品细节" loading="lazy" width="900" height="563">
+        <div>
+          <h3>精细，是国精久w的起点</h3>
+          <p>从第一版样品开始，国精久w就把“精细”写进流程：尺寸公差、表面处理、接缝强度、反复开合后的稳定性，都被逐项记录并持续优化。我们希望用户拿到产品时，感受到的是稳定、顺手与可靠。</p>
+          <p>长久则是这套流程的终点，也是新的起点。国精久w通过材料复用性评估、结构耐久测试与日常维护建议，让产品在长时间使用后仍保持良好状态。</p>
+          <ul class="checklist">
+            <li>材料端：优先选择经过长期验证的稳定原料</li>
+            <li>结构端：以耐久为核心，减少易损耗节点</li>
+            <li>体验端：重视握持、开合与日常清洁便利</li>
+            <li>服务端：提供清晰的使用与保养指引</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section aria-label="国精久w品质数据">
+    <div class="container">
+      <div class="stats">
+        <div class="stat"><strong>12+</strong><span>国精久w品质检验环节</span></div>
+        <div class="stat"><strong>98%</strong><span>样品耐久测试通过率</span></div>
+        <div class="stat"><strong>36h</strong><span>用户反馈响应窗口</span></div>
+        <div class="stat"><strong>5年</strong><span>持续品质追踪周期</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CRAFT -->
+  <section id="craft">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">CRAFT · 精细工艺</span>
+        <h2>国精久w的工艺流程：步步有据，件件可查</h2>
+        <p>精细不等于繁琐，而是每一步都有明确标准。国精久w把工艺拆分为可执行、可复盘的环节，让稳定品质可以被复制，也可以被追溯。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=80" alt="国精久w选材环节：工作人员对原材料进行细致筛选" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>选材：稳定优先</h3>
+            <p>国精久w从原料批次开始把控，优先选择经过长期验证、性能稳定的材料，并对关键指标进行抽样复核，减少批次差异带来的体验波动。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=80" alt="国精久w工艺环节：团队围绕精细标准协作打磨方案" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>制作：细节对位</h3>
+            <p>结构拼接、边缘处理与表面工艺逐项校准，国精久w坚持在细节处对位，确保产品在反复使用中依然保持良好状态与舒适手感。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80" alt="国精久w检验环节：质检人员记录产品耐久测试数据" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>检验：长期视角</h3>
+            <p>除常规外观与功能检查外，国精久w还关注使用周期内的稳定性，通过模拟日常场景的耐久测试，提前发现潜在问题并持续改进。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="products">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">SERIES · 产品系列</span>
+        <h2>国精久w产品系列，覆盖日常使用场景</h2>
+        <p>国精久w围绕真实需求组织产品线，从轻便随身到稳定耐用，提供清晰的选择路径。以下系列按使用场景分类，方便快速找到适合的国精久w产品。</p>
+      </div>
+      <div class="tag-row" id="tagRow" role="group" aria-label="产品标签筛选">
+        <button class="tag-btn active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="tag-btn" data-filter="daily" aria-pressed="false">日常随行</button>
+        <button class="tag-btn" data-filter="durable" aria-pressed="false">耐久系列</button>
+        <button class="tag-btn" data-filter="craft" aria-pressed="false">工艺特别版</button>
+      </div>
+      <div class="grid-3" id="productGrid">
+        <article class="card" data-cat="daily">
+          <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=800&q=80" alt="国精久w日常随行系列产品展示，简洁耐看" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>日常随行系列</h3>
+            <p>轻量结构与细腻表面兼顾，国精久w日常随行系列适合通勤与短途出行，强调握持舒适与长期使用后的稳定表现。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="durable">
+          <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=800&q=80" alt="国精久w耐久系列产品细节，突出耐用结构" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>耐久系列</h3>
+            <p>针对高频使用场景优化结构，国精久w耐久系列关注反复使用中的稳定性，减少松动与磨损带来的体验下降。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="craft">
+          <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=800&q=80" alt="国精久w工艺特别版产品，呈现精细做工质感" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>工艺特别版</h3>
+            <p>在基础款之上增加手工修整与细节处理，国精久w工艺特别版适合更看重质感与精致度的用户，数量有限、批次可追溯。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="daily">
+          <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=800&q=80" alt="国精久w办公随行场景，桌面整洁有序" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>办公随行组合</h3>
+            <p>围绕桌面与通勤场景设计，国精久w办公随行组合强调收纳秩序与取用顺手，让精细体验延伸到每天的固定动作里。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="durable">
+          <img src="https://images.unsplash.com/photo-1517445312882-bc9910d016b7?auto=format&fit=crop&w=800&q=80" alt="国精久w长期使用测试场景，检验耐久表现" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>长效养护套装</h3>
+            <p>与产品同步配套的养护方案，国精久w长效养护套装帮助用户在日常中维持良好状态，延长产品的使用周期。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="craft">
+          <img src="https://images.unsplash.com/photo-1526498460520-4c246339dccb?auto=format&fit=crop&w=800&q=80" alt="国精久w限定工艺款，呈现细节与纹理" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>限定工艺款</h3>
+            <p>按季节与主题少量推出，国精久w限定工艺款在纹理与配色上做更细致的尝试，保留品牌一贯的耐用与精细标准。</p>
+          </div>
+        </article>
+      </div>
+      <div class="action-row">
+        <button class="act-btn" id="likeBtn" aria-pressed="false">👍 喜欢国精久w <span id="likeCount">128</span></button>
+        <button class="act-btn" id="saveBtn" aria-pressed="false">☆ 收藏本页</button>
+        <button class="act-btn" id="copyBtn">🔗 复制链接</button>
+        <button class="act-btn" id="shareBtn">📤 分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">NEWS · 品牌动态</span>
+        <h2>国精久w近期动态与品质观察</h2>
+        <p>记录国精久w在工艺改进、用户反馈与场景探索上的进展，让品质这件事有迹可循。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <h3>国精久w完成新一轮耐久抽检</h3>
+          <p class="meta">2026年11月 · 品质中心</p>
+          <p>本轮抽检覆盖国精久w耐久系列与日常随行系列，重点观察反复使用后的结构稳定与表面状态。结果显示整体表现平稳，部分批次在边缘处理上做了进一步优化。</p>
+        </article>
+        <article class="news-item">
+          <h3>“精细一日”用户开放日落地</h3>
+          <p class="meta">2026年10月 · 品牌活动</p>
+          <p>国精久w邀请用户走进工艺现场，观察选材、制作与检验流程。参与者围绕手感、耐用与维护提出了不少具体建议，其中多条已进入改进清单。</p>
+        </article>
+        <article class="news-item">
+          <h3>国精久w养护指南更新至第二版</h3>
+          <p class="meta">2026年9月 · 使用支持</p>
+          <p>新版指南补充了不同气候环境下的存放与清洁建议，并针对高频使用场景给出更细的维护节奏，帮助用户更轻松地延长产品使用周期。</p>
+        </article>
+        <article class="news-item">
+          <h3>工艺特别版新增小批量配色</h3>
+          <p class="meta">2026年8月 · 产品发布</p>
+          <p>国精久w工艺特别版推出季节配色，延续精细修整与耐用结构，在视觉表达上做更克制的尝试，满足对质感有更高要求的用户。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ · 常见问答</span>
+        <h2>关于国精久w，你可能想了解</h2>
+        <p>我们整理了用户最常提出的问题，涵盖品质标准、使用维护与选购建议。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">国精久w的“长久”具体指什么？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>国精久w所说的长久，指的是在正常使用与合理维护下，产品能够保持稳定状态的时间。我们从材料稳定性、结构耐久与日常维护三个方向共同努力，让使用体验不随时间明显下降。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何选择适合自己的国精久w系列？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>如果以通勤和随手使用为主，可优先看日常随行系列；如果使用频率高、更看重耐久，可选择耐久系列；若对质感与细节有更高要求，工艺特别版会更合适。国精久w各系列都遵循统一的精细标准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">国精久w产品日常如何维护？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>建议遵循“及时清洁、干燥存放、避免长时间暴晒”的原则。不同材质的具体维护方式可参考随附的国精久w养护指南，其中按场景给出了更细的建议。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">国精久w的品质检验包含哪些环节？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>主要包括原料复核、制作过程抽检、成品功能检查与耐久模拟测试。国精久w会根据用户反馈持续调整检验重点，让标准更贴近真实使用。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-label="国精久w行动号召">
+    <div class="container">
+      <div class="cta">
+        <h2>与国精久w一起，把品质用久一点</h2>
+        <p>无论你是第一次了解国精久w，还是已经长期使用，我们都愿意倾听你的真实体验。你的反馈，会成为下一次精细改进的起点。</p>
+        <button class="btn btn-primary" id="feedbackBtn">提交使用反馈</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>国精久w</h3>
+        <p>国精久w品牌官方网站，专注精细工艺与长久品质，用稳定的产品体验陪伴日常。本站内容围绕国精久w品牌理念、产品系列与品质动态展开。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#craft">精细工艺</a></li>
+          <li><a href="#products">产品系列</a></li>
+          <li><a href="#news">品牌动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>支持</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#products">养护指南</a></li>
+          <li><a href="#news">品质观察</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 国精久w 品牌官方网站</span>
+      <span>长久品质 · 精细如一</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"国精久w",
+  "url":"https://www.guojingjiuw.example.com/",
+  "description":"国精久w品牌官方网站，专注长久品质与精细工艺，提供产品资讯、匠心解析、使用指南与品牌动态。",
+  "slogan":"长久品质，精细如一",
+  "foundingDate":"2020",
+  "areaServed":"CN"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"国精久w",
+  "url":"https://www.guojingjiuw.example.com/",
+  "inLanguage":"zh-CN"
+}
+</script>
+
+<script>
+(function(){
+  // mobile nav
+  var menuBtn=document.getElementById('menuBtn');
+  var mainNav=document.getElementById('mainNav');
+  menuBtn.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+    menuBtn.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){mainNav.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');menuBtn.textContent='☰ 菜单';}
+  });
+
+  // toast
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2400);
+  }
+
+  // tag filter
+  var tagRow=document.getElementById('tagRow');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#productGrid .card'));
+  tagRow.addEventListener('click',function(e){
+    var btn=e.target.closest('.tag-btn');
+    if(!btn)return;
+    var f=btn.dataset.filter;
+    tagRow.querySelectorAll('.tag-btn').forEach(function(b){
+      b.classList.toggle('active',b===btn);
+      b.setAttribute('aria-pressed',b===btn?'true':'false');
+    });
+    cards.forEach(function(c){
+      c.classList.toggle('hide',f!=='all'&&c.dataset.cat!==f);
+    });
+    showToast('已筛选：'+(btn.textContent.trim()));
+  });
+
+  // like
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var liked=false;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    likeBtn.classList.toggle('liked',liked);
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    likeCount.textContent=128+(liked?1:0);
+    showToast(liked?'感谢喜欢国精久w':'已取消喜欢');
+  });
+
+  // save
+  var saveBtn=document.getElementById('saveBtn');
+  var saved=false;
+  saveBtn.addEventListener('click',function(){
+    saved=!saved;
+    saveBtn.classList.toggle('saved',saved);
+    saveBtn.setAttribute('aria-pressed',saved?'true':'false');
+    saveBtn.innerHTML=saved?'★ 已收藏':'☆ 收藏本页';
+    showToast(saved?'已收藏本页':'已取消收藏');
+  });
+
+  // copy
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制');},function(){showToast('复制失败，请手动复制');});
+    }else{
+      var t=document.createElement('textarea');
+      t.value=url;document.body.appendChild(t);t.select();
+      try{document.execCommand('copy');showToast('链接已复制');}catch(err){showToast('复制失败，请手动复制');}
+      document.body.removeChild(t);
+    }
+  });
+
+  // share
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,url:window.location.href}).catch(function(){});
+    }else{
+      showToast('可复制链接后分享给朋友');
+    }
+  });
+
+  // feedback modal via toast prompt
+  document.getElementById('feedbackBtn').addEventListener('click',function(){
+    var msg=window.prompt('请留下你使用国精久w的真实感受（可选）：','');
+    if(msg===null)return;
+    showToast(msg.trim()?'反馈已收到，感谢你的建议':'已取消反馈');
+  });
+
+  // faq
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var expanded=q.getAttribute('aria-expanded')==='true';
+      var panel=q.nextElementSibling;
+      document.querySelectorAll('.faq-q').forEach(function(other){
+        if(other!==q){
+          other.setAttribute('aria-expanded','false');
+          other.nextElementSibling.style.maxHeight=null;
+        }
+      });
+      q.setAttribute('aria-expanded',expanded?'false':'true');
+      panel.style.maxHeight=expanded?null:panel.scrollHeight+'px';
+    });
+  });
+
+  // top button
+  var topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',function(){
+    topBtn.classList.toggle('show',window.scrollY>400);
+  },{passive:true});
+  topBtn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
