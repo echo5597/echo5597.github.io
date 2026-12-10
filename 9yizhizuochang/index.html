@@ -1,0 +1,931 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9一制作厂官网_视觉创意制作服务_品牌短片与数字内容工厂</title>
+<meta name="description" content="9一制作厂官网，专注品牌视觉创意制作，提供短片拍摄、数字内容生产、创意策划与后期制作服务，用工业化流程打造有质感的品牌影像。">
+<meta name="keywords" content="9一制作厂,视觉创意制作,品牌短片,数字内容工厂,创意策划,后期制作">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="9一制作厂官网_视觉创意制作服务_品牌短片与数字内容工厂">
+<meta property="og:description" content="9一制作厂专注品牌视觉创意制作，短片拍摄、数字内容生产与后期制作一体化，用流程与审美交付可靠的影像作品。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f4e8c;
+  --brand-deep:#153a6b;
+  --brand-soft:#e8f0fa;
+  --accent:#e0723c;
+  --accent-soft:#fcefe7;
+  --ink:#1c2430;
+  --ink-2:#4a5568;
+  --line:#dde5ef;
+  --bg:#f6f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(28,46,74,.08);
+  --shadow-lg:0 18px 48px rgba(28,46,74,.14);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+.container{width:100%;max-width:1180px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;z-index:999}
+.skip:focus{left:8px;top:8px}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.32rem;letter-spacing:.5px;color:var(--brand-deep)}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:38px;height:38px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-deep));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-deep);font-size:1.05rem;border-radius:10px;padding:8px 12px;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent)}
+.main-nav ul{display:flex;gap:4px;list-style:none;align-items:center;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:8px 13px;border-radius:9px;color:var(--ink-2);
+  font-size:.95rem;font-weight:500;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.main-nav a:focus-visible{outline:2px solid var(--brand)}
+.nav-cta{
+  background:var(--accent)!important;color:#fff!important;font-weight:600!important;
+}
+.nav-cta:hover{background:#c85f2c!important;text-decoration:none}
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#173a6a 0%,#1f4e8c 48%,#2a6bb5 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(224,114,60,.35),transparent 46%),
+             radial-gradient(circle at 12% 88%,rgba(255,255,255,.14),transparent 40%);
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center;padding:76px 0 84px}
+.hero-badge{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:5px 14px;border-radius:999px;margin-bottom:20px;
+}
+.hero h1{font-size:clamp(1.75rem,4vw,2.85rem);line-height:1.28;font-weight:800;letter-spacing:1px}
+.hero h1 .hl{color:#ffcfb0}
+.hero p{margin-top:18px;font-size:clamp(.95rem,1.4vw,1.06rem);color:#dce8f7;max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.btn{
+  display:inline-block;padding:12px 26px;border-radius:999px;font-weight:600;font-size:.95rem;
+  transition:transform .2s,box-shadow .2s,background .2s;border:none;cursor:pointer;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 26px rgba(224,114,60,.4)}
+.btn-primary:hover{background:#c85f2c}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.hero-stats{
+  display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:38px;
+}
+.hero-stats div{
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);
+  border-radius:12px;padding:14px 16px;
+}
+.hero-stats strong{display:block;font-size:1.5rem;color:#ffcfb0;line-height:1.2}
+.hero-stats span{font-size:.85rem;color:#cfe0f4}
+.hero-visual{
+  position:relative;border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.22);
+  box-shadow:0 26px 60px rgba(8,22,42,.45);transform:rotate(-1.2deg);
+}
+.hero-visual img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.hero-visual .cap{
+  position:absolute;left:0;right:0;bottom:0;padding:16px 18px 14px;
+  background:linear-gradient(180deg,transparent,rgba(9,25,48,.86));
+  font-size:.86rem;color:#e8f0fa;
+}
+/* search band */
+.search-band{background:#fff;border-bottom:1px solid var(--line);padding:22px 0}
+.search-wrap{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.search-wrap label{font-weight:600;color:var(--ink-2);font-size:.95rem;white-space:nowrap}
+.search-field{
+  flex:1 1 260px;display:flex;align-items:center;gap:8px;
+  background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:6px 8px 6px 18px;
+}
+.search-field input{
+  flex:1;border:none;background:transparent;font-size:1rem;padding:8px 0;color:var(--ink);min-width:0;
+}
+.search-field input:focus{outline:none}
+.search-field:focus-within{border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,78,140,.14)}
+.search-btn{
+  background:var(--brand);color:#fff;border:none;border-radius:999px;
+  padding:9px 22px;font-size:.92rem;font-weight:600;cursor:pointer;transition:background .2s;
+}
+.search-btn:hover{background:var(--brand-deep)}
+.search-hint{font-size:.85rem;color:var(--ink-2);flex-basis:100%}
+.search-hint.active{color:var(--accent);font-weight:600}
+/* sections */
+section{padding:72px 0}
+.section-head{max-width:760px;margin-bottom:40px}
+.section-head h2{
+  font-size:clamp(1.4rem,2.6vw,1.95rem);font-weight:800;color:var(--brand-deep);
+  letter-spacing:.5px;line-height:1.35;
+}
+.section-head h2::before{
+  content:"";display:inline-block;width:26px;height:4px;border-radius:2px;
+  background:var(--accent);vertical-align:middle;margin-right:12px;transform:translateY(-3px);
+}
+.section-head p{margin-top:14px;color:var(--ink-2);font-size:.98rem}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+/* services */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:28px 24px;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#b9cde8}
+.card .ico{
+  width:48px;height:48px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-size:1.35rem;font-weight:800;margin-bottom:18px;
+}
+.card h3{font-size:1.1rem;color:var(--ink);margin-bottom:10px;font-weight:700}
+.card p{font-size:.93rem;color:var(--ink-2)}
+.card ul{margin-top:14px;padding-left:18px;font-size:.9rem;color:var(--ink-2)}
+.card ul li{margin-bottom:5px}
+/* process */
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:step}
+.process-item{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:12px;padding:22px 20px;box-shadow:var(--shadow);
+}
+.process-item .step-no{font-size:.8rem;font-weight:700;letter-spacing:1.4px;color:var(--accent)}
+.process-item h3{font-size:1.02rem;margin:8px 0 8px;color:var(--brand-deep)}
+.process-item p{font-size:.9rem;color:var(--ink-2)}
+/* filters + works */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:30px}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:8px 20px;border-radius:999px;font-size:.9rem;cursor:pointer;
+  transition:all .2s;font-weight:500;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.filter-btn:focus-visible{outline:3px solid rgba(31,78,140,.4);outline-offset:2px}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.works-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.work{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column;
+}
+.work:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.work img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.work-body{padding:20px 20px 22px;flex:1;display:flex;flex-direction:column}
+.work-tag{
+  display:inline-block;font-size:.75rem;font-weight:600;color:var(--brand-deep);
+  background:var(--brand-soft);border-radius:6px;padding:3px 10px;margin-bottom:10px;align-self:flex-start;
+}
+.work h3{font-size:1.04rem;margin-bottom:8px;color:var(--ink)}
+.work p{font-size:.9rem;color:var(--ink-2);flex:1}
+.work-meta{display:flex;justify-content:space-between;align-items:center;margin-top:16px;padding-top:14px;border-top:1px dashed var(--line);font-size:.83rem;color:#7a879b}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:5px 14px;font-size:.83rem;color:var(--ink-2);cursor:pointer;display:inline-flex;
+  align-items:center;gap:6px;transition:all .2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:600}
+.like-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.work.hide{display:none}
+.no-result{
+  display:none;grid-column:1/-1;text-align:center;padding:44px 20px;
+  color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+.no-result.show{display:block}
+/* insights */
+.insights{display:grid;grid-template-columns:1.3fr 1fr;gap:28px}
+.insight-main{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+}
+.insight-main img{width:100%;aspect-ratio:16/8;object-fit:cover}
+.insight-main div{padding:26px 26px 30px}
+.insight-main h3{font-size:1.2rem;color:var(--brand-deep);margin-bottom:12px}
+.insight-main p{font-size:.94rem;color:var(--ink-2)}
+.insight-list{display:flex;flex-direction:column;gap:14px}
+.insight-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 20px;
+  box-shadow:var(--shadow);transition:transform .2s,border-color .2s;
+}
+.insight-item:hover{transform:translateX(4px);border-color:#b9cde8}
+.insight-item .date{font-size:.78rem;color:var(--accent);font-weight:600;letter-spacing:.6px}
+.insight-item h4{font-size:.98rem;margin:5px 0 6px;color:var(--ink)}
+.insight-item p{font-size:.87rem;color:var(--ink-2)}
+/* stats strip */
+.stats-strip{background:linear-gradient(120deg,var(--brand-deep),var(--brand));color:#fff;padding:56px 0}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;text-align:center}
+.stats-grid strong{display:block;font-size:clamp(1.6rem,3.4vw,2.3rem);color:#ffcfb0;font-weight:800;line-height:1.2}
+.stats-grid span{font-size:.9rem;color:#d6e4f6}
+/* faq */
+.faq-list{display:flex;flex-direction:column;gap:12px;max-width:920px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:18px 22px;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:14px;
+}
+.faq-q:hover{color:var(--brand-deep)}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q .plus{flex:0 0 auto;font-size:1.2rem;color:var(--accent);transition:transform .25s;line-height:1}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 22px}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:20px}
+.faq-a p{font-size:.93rem;color:var(--ink-2)}
+/* cta / contact */
+.cta{
+  background:linear-gradient(120deg,#173a6a,#2a6bb5);color:#fff;
+  border-radius:20px;padding:52px 40px;position:relative;overflow:hidden;
+  box-shadow:var(--shadow-lg);
+}
+.cta::before{
+  content:"";position:absolute;right:-60px;top:-60px;width:260px;height:260px;border-radius:50%;
+  background:rgba(224,114,60,.32);filter:blur(6px);
+}
+.cta > *{position:relative;z-index:1}
+.cta h2{font-size:clamp(1.4rem,2.8vw,1.9rem);margin-bottom:14px}
+.cta p{color:#d7e5f6;max-width:620px;font-size:.98rem}
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+.contact-item{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:18px}
+.contact-item strong{display:block;font-size:.82rem;letter-spacing:1.2px;color:#ffcfb0;margin-bottom:6px}
+.contact-item span{font-size:.95rem;color:#eef5ff;word-break:break-all}
+.copy-btn{
+  margin-top:12px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.36);
+  color:#fff;border-radius:8px;padding:5px 14px;font-size:.8rem;cursor:pointer;transition:background .2s;
+}
+.copy-btn:hover{background:rgba(255,255,255,.3)}
+/* footer */
+.site-footer{background:#101c30;color:#b8c6dc;padding:54px 0 28px;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:32px;margin-bottom:36px}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:14px;letter-spacing:.5px}
+.site-footer p{font-size:.88rem;color:#94a6c0;line-height:1.85}
+.site-footer ul{list-style:none}
+.site-footer ul li{margin-bottom:9px}
+.site-footer ul a{color:#b8c6dc;font-size:.88rem}
+.site-footer ul a:hover{color:#ffcfb0;text-decoration:none}
+.footer-bottom{border-top:1px solid #253552;padding-top:20px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:.82rem;color:#7f92ad}
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:36px;transform:translate(-50%,20px);
+  background:#1c2430;color:#fff;padding:11px 24px;border-radius:999px;font-size:.9rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:all .3s;z-index:500;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* back to top */
+.to-top{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.15rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:all .3s;z-index:400;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-3px)}
+.to-top:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:34px;padding:56px 0 64px}
+  .hero-visual{transform:none;max-width:620px}
+  .grid-3,.works-grid{grid-template-columns:repeat(2,1fr)}
+  .process{grid-template-columns:repeat(2,1fr)}
+  .insights{grid-template-columns:1fr}
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:30px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .contact-grid{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  .header-inner{flex-wrap:wrap;padding:10px 0}
+  .nav-toggle{display:inline-block}
+  .main-nav{width:100%;display:none}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;align-items:stretch;gap:2px;padding:8px 0 12px}
+  .main-nav a{padding:11px 14px;border-radius:8px}
+  section{padding:52px 0}
+  .grid-3,.works-grid,.process{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .stats-grid{grid-template-columns:1fr 1fr;gap:24px}
+  .cta{padding:36px 22px}
+  .footer-grid{grid-template-columns:1fr;gap:26px}
+  .search-wrap{gap:10px}
+  .to-top{right:14px;bottom:16px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="9一制作厂官网首页">
+      <span class="logo-mark" aria-hidden="true">9一</span>
+      9一制作厂
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#services">制作能力</a></li>
+        <li><a href="#process">制作流程</a></li>
+        <li><a href="#works">作品案例</a></li>
+        <li><a href="#insights">行业观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a class="nav-cta" href="#contact">预约制作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <span class="hero-badge">9 一 制 作 厂 · 视 觉 内 容 工 厂</span>
+        <h1 id="heroTitle">9一制作厂：把品牌的<span class="hl">视觉创意</span>做成可复用的内容资产</h1>
+        <p>9一制作厂是一支以流程驱动的视觉创意制作团队，从创意策划、拍摄执行到后期制作一体化交付，为品牌提供短片、平面与数字内容的生产服务。我们相信好的影像不是灵光一现，而是被稳定生产出来的。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">查看制作案例</a>
+          <a class="btn btn-ghost" href="#contact">聊聊你的项目</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>9</strong><span>条标准化制作流水线</span></div>
+          <div><strong>1</strong><span>个专属项目经理全程跟进</span></div>
+          <div><strong>48h</strong><span>内给出创意方向初稿</span></div>
+          <div><strong>7 年</strong><span>品牌影像制作经验积累</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=900&q=70" alt="9一制作厂摄制组在户外进行品牌短片拍摄" width="900" height="675" loading="eager">
+        <figcaption class="cap">9一制作厂外景组 · 品牌短片实拍现场</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="search-band">
+    <div class="container">
+      <div class="search-wrap" role="search">
+        <label for="caseSearch">站内检索</label>
+        <div class="search-field">
+          <input id="caseSearch" type="search" placeholder="输入关键词，如：短片、品牌、后期、城市" aria-describedby="searchHint" autocomplete="off">
+          <button class="search-btn" id="searchBtn" type="button">搜索</button>
+        </div>
+        <p class="search-hint" id="searchHint" aria-live="polite">可检索作品与观察栏目，试试“短片”“城市”“后期”。</p>
+      </div>
+    </div>
+  </div>
+
+  <section id="services" aria-labelledby="servicesTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="servicesTitle">9一制作厂的制作能力</h2>
+        <p>我们把一个品牌影像项目拆解成可以协作、可以复盘、可以复制的模块。9一制作厂不靠单点灵感，而是靠完整链路保证每一次交付的完成度。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">01</div>
+          <h3>品牌短片制作</h3>
+          <p>面向品牌形象片、产品片、节点传播片，提供从脚本到成片的完整短片制作服务，适配线上投放与线下大屏两种观看场景。</p>
+          <ul>
+            <li>创意脚本与分镜设计</li>
+            <li>导演组与摄制组执行</li>
+            <li>调色、混音、字幕包装</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">02</div>
+          <h3>数字内容生产</h3>
+          <p>9一制作厂以内容工厂的方式持续供给短视频、图文与社交素材，帮助品牌在长周期内保持稳定的更新节奏与统一的视觉语言。</p>
+          <ul>
+            <li>短视频矩阵批量产出</li>
+            <li>平面视觉与产品图</li>
+            <li>素材库整理与归档</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">03</div>
+          <h3>创意策划与脚本</h3>
+          <p>在开机之前解决问题。我们与品牌方共同梳理传播目标、受众与内容边界，把模糊的想法落成可执行的拍摄脚本。</p>
+          <ul>
+            <li>传播主题与内容策略</li>
+            <li>故事结构与文案撰写</li>
+            <li>参考片与视觉基调</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">04</div>
+          <h3>后期制作中心</h3>
+          <p>剪辑、调色、特效、声音在同一套流程内完成，减少多环节衔接带来的损耗，让9一制作厂的成片质感保持稳定。</p>
+          <ul>
+            <li>非线剪辑与节奏重塑</li>
+            <li>色彩统一与风格调色</li>
+            <li>声音设计与配乐选型</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">05</div>
+          <h3>视觉资产整理</h3>
+          <p>一次拍摄，多次使用。9一制作厂会在项目结束后交付结构化素材，方便品牌后续在不同渠道反复调用与二次创作。</p>
+          <ul>
+            <li>素材命名与分类规范</li>
+            <li>多尺寸版本导出</li>
+            <li>版权与使用说明</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">06</div>
+          <h3>内容共创工作坊</h3>
+          <p>面向内部团队的创意共建方式，帮助品牌市场部形成自己的内容判断标准，让后续与9一制作厂的合作更加顺畅高效。</p>
+          <ul>
+            <li>案例拆解与复盘</li>
+            <li>视觉规范梳理</li>
+            <li>内容排期共创</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" class="alt-bg" aria-labelledby="processTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="processTitle">9一制作厂的标准化流程</h2>
+        <p>“制作厂”三个字意味着秩序。我们把项目切成四个阶段，每个阶段都有清晰的交付物与确认节点，让品牌方随时知道项目走到了哪里。</p>
+      </div>
+      <div class="process">
+        <article class="process-item">
+          <div class="step-no">STEP 01</div>
+          <h3>需求对齐</h3>
+          <p>确认传播目标、受众、投放渠道与预算区间，输出项目简报与时间表，避免后期反复修改方向。</p>
+        </article>
+        <article class="process-item">
+          <div class="step-no">STEP 02</div>
+          <h3>创意提案</h3>
+          <p>9一制作厂在 48 小时内给出创意方向初稿，包含脚本框架、视觉参考与拍摄可行性说明。</p>
+        </article>
+        <article class="process-item">
+          <div class="step-no">STEP 03</div>
+          <h3>拍摄执行</h3>
+          <p>排期、勘景、置景、演员与器材统一协调，现场按分镜推进，关键镜头当天完成回看。</p>
+        </article>
+        <article class="process-item">
+          <div class="step-no">STEP 04</div>
+          <h3>后期交付</h3>
+          <p>粗剪确认、精剪调色、声音混录，最终按渠道输出多版本成片与结构化素材包。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="worksTitle">9一制作厂的作品案例</h2>
+        <p>以下为9一制作厂近年承接的部分品牌影像项目，按内容类型分类，点击标签可筛选。每一支片子的背后，都是一次对内容目标的重新理解。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="作品类型筛选">
+        <button class="filter-btn active" data-filter="all" type="button">全部作品</button>
+        <button class="filter-btn" data-filter="film" type="button">品牌短片</button>
+        <button class="filter-btn" data-filter="digital" type="button">数字内容</button>
+        <button class="filter-btn" data-filter="city" type="button">城市影像</button>
+        <button class="filter-btn" data-filter="product" type="button">产品视觉</button>
+      </div>
+      <div class="works-grid" id="worksGrid">
+        <article class="work" data-cat="film" data-keywords="品牌短片 形象片 河流 清晨">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=70" alt="9一制作厂品牌短片《一条河流的清晨》拍摄现场" width="700" height="438" loading="lazy">
+          <div class="work-body">
+            <span class="work-tag">品牌短片</span>
+            <h3>《一条河流的清晨》品牌形象片</h3>
+            <p>以清晨河岸的一天为线索，为一家生活品牌拍摄 3 分钟形象片，用真实光线与自然声场建立温和的品牌气质。</p>
+            <div class="work-meta">
+              <span>2026 · 3 分钟</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="like-count">126</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-cat="digital" data-keywords="数字内容 短视频 矩阵 系列 更新">
+          <img src="https://images.unsplash.com/photo-1536240478700-b869070f9279?auto=format&fit=crop&w=700&q=70" alt="9一制作厂为消费品牌批量制作的数字短视频内容" width="700" height="438" loading="lazy">
+          <div class="work-body">
+            <span class="work-tag">数字内容</span>
+            <h3>消费品牌 · 季度短视频矩阵</h3>
+            <p>一个季度内持续产出 24 条短视频，统一视觉模板与节奏规范，让品牌在社交渠道保持稳定可见度。</p>
+            <div class="work-meta">
+              <span>2026 · 24 条</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="like-count">98</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-cat="city" data-keywords="城市影像 航拍 夜间 城市 记录">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="9一制作厂城市影像项目中的夜间城市航拍画面" width="700" height="438" loading="lazy">
+          <div class="work-body">
+            <span class="work-tag">城市影像</span>
+            <h3>《夜行地图》城市影像计划</h3>
+            <p>以夜间城市为拍摄对象，用航拍与地面跟拍结合的方法，记录城市在灯光下的另一张面孔。</p>
+            <div class="work-meta">
+              <span>2025 · 5 分钟</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="like-count">214</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-cat="product" data-keywords="产品视觉 静物 广告 棚拍 后期">
+          <img src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?auto=format&fit=crop&w=700&q=70" alt="9一制作厂棚内拍摄的产品静物视觉广告画面" width="700" height="438" loading="lazy">
+          <div class="work-body">
+            <span class="work-tag">产品视觉</span>
+            <h3>家居新品 · 静物视觉广告</h3>
+            <p>棚拍与后期合成结合，为家居新品打造一组可延展的静物视觉，兼顾电商详情与线下物料使用。</p>
+            <div class="work-meta">
+              <span>2025 · 组图 18 张</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="like-count">75</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-cat="film" data-keywords="品牌短片 人物 纪录 工序 手作">
+          <img src="https://images.unsplash.com/photo-1500917293891-ef795e70e1f6?auto=format&fit=crop&w=700&q=70" alt="9一制作厂纪录短片拍摄中的手作工序特写" width="700" height="438" loading="lazy">
+          <div class="work-body">
+            <span class="work-tag">品牌短片</span>
+            <h3>《手上的工序》纪录短片</h3>
+            <p>跟拍手作工序的完整流程，用长镜头保留动作的连续性，让产品背后的时间被看见。</p>
+            <div class="work-meta">
+              <span>2025 · 8 分钟</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="like-count">167</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-cat="digital" data-keywords="数字内容 后期 调色 声音 版本">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="9一制作厂后期制作中心的调色与声音工作台" width="700" height="438" loading="lazy">
+          <div class="work-body">
+            <span class="work-tag">数字内容</span>
+            <h3>跨渠道成片 · 后期多版本交付</h3>
+            <p>同一批素材输出横屏、竖屏、方屏三类版本，统一调色与字幕规范，降低品牌的渠道适配成本。</p>
+            <div class="work-meta">
+              <span>2026 · 9 个版本</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="like-count">61</span></button>
+            </div>
+          </div>
+        </article>
+        <p class="no-result" id="noResult">没有找到匹配的作品，试试“短片”“城市”“后期”等关键词。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats-strip" aria-label="9一制作厂数据概览">
+    <div class="container stats-grid">
+      <div><strong>260+</strong><span>累计交付影像项目</span></div>
+      <div><strong>90+</strong><span>合作过的品牌客户</span></div>
+      <div><strong>18</strong><span>常驻合作导演与摄影师</span></div>
+      <div><strong>96%</strong><span>项目按期交付率</span></div>
+    </div>
+  </section>
+
+  <section id="insights" class="alt-bg" aria-labelledby="insightsTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="insightsTitle">9一制作厂的行业观察</h2>
+        <p>制作厂不只是执行方。我们把项目里反复出现的问题写下来，形成对内容生产这件事的持续观察。</p>
+      </div>
+      <div class="insights">
+        <article class="insight-main">
+          <img src="https://images.unsplash.com/photo-1497015289639-54688650d173?auto=format&fit=crop&w=900&q=70" alt="9一制作厂团队在会议室进行创意脚本讨论" width="900" height="450" loading="lazy">
+          <div>
+            <span class="work-tag">方法观察</span>
+            <h3>为什么品牌短片越来越需要“流程感”</h3>
+            <p>当内容需求从单支大片变成持续更新，制作方的价值就从“拍得好看”转向“稳定地产出好看”。9一制作厂在近两年的项目里发现，品牌方更在意的是一次合作能否形成可复用的方法与素材。流程不是创意的对立面，它让创意有地方落地，也让下一次创作不必从零开始。这也是我们把自身定位为“制作厂”的原因：有流水线，才有稳定的品质基线。</p>
+          </div>
+        </article>
+        <div class="insight-list">
+          <article class="insight-item">
+            <span class="date">2026 / 11 / 18</span>
+            <h4>短片时长正在被重新定义</h4>
+            <p>三分钟并不长，前提是每一秒都在推进信息。9一制作厂在项目复盘中总结出的经验是：先确定观看场景，再决定片子长度。</p>
+          </article>
+          <article class="insight-item">
+            <span class="date">2026 / 10 / 06</span>
+            <h4>素材归档是被低估的制作环节</h4>
+            <p>一次拍摄产生的大量素材，如果没有结构化整理，半年后几乎无法再用。规范命名与分类，是内容资产化的第一步。</p>
+          </article>
+          <article class="insight-item">
+            <span class="date">2026 / 08 / 22</span>
+            <h4>数字内容不等于批量复制</h4>
+            <p>统一模板能提升效率，但每条内容仍需要自己的信息点。9一制作厂在矩阵项目里坚持“统一视觉、独立文案”。</p>
+          </article>
+          <article class="insight-item">
+            <span class="date">2026 / 06 / 09</span>
+            <h4>城市影像的在地性如何保留</h4>
+            <p>航拍容易拍出相似的宏大感，真正有辨识度的是街巷尺度。我们在夜间城市项目里刻意增加了地面视角比例。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="faqTitle">关于9一制作厂的常见问题</h2>
+        <p>合作前常被问到的问题，我们整理在这里。如果还有疑问，欢迎直接联系制作厂的项目经理。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">9一制作厂能承接多大规模的项目？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>从单条品牌短片到跨季度的内容矩阵均可承接。项目规模不同，配置的导演、摄制与后期人员会相应调整，但标准化流程保持一致。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">从确认合作到拿到成片通常需要多久？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>常规品牌短片约三到五周，包含创意确认、拍摄与后期。数字内容类项目按条数排期，紧急项目可与项目经理协商加急通道。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">拍摄前需要品牌方准备什么？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>一份清晰的传播目标说明、必要的产品与场地信息、以及一位能参与确认的对接人。创意与脚本部分由9一制作厂负责推进。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">后期修改的次数如何计算？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>粗剪与精剪阶段各包含两轮修改。超出部分按工时另计。我们会在项目启动时把修改规则写进合作说明，避免后续争议。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">成片素材的版权归属是怎样的？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>项目交付后，成片与素材的使用权按合同约定归属品牌方。第三方字体、音乐与素材的授权范围会在交付清单中注明。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="cta">
+        <h2 id="contactTitle">和9一制作厂，聊聊你的下一个影像项目</h2>
+        <p>无论是还没想清楚方向的品牌短片，还是需要长期供给的数字内容，都可以先和我们交换一次想法。制作厂的项目经理会在一个工作日内回复。</p>
+        <div class="contact-grid">
+          <div class="contact-item">
+            <strong>项目合作邮箱</strong>
+            <span id="mailText">studio@9yi-production.cn</span>
+            <button class="copy-btn" type="button" data-copy="studio@9yi-production.cn">复制邮箱</button>
+          </div>
+          <div class="contact-item">
+            <strong>制作厂地址</strong>
+            <span>城市创意园 9 号楼 · 9一制作厂</span>
+          </div>
+          <div class="contact-item">
+            <strong>工作时间</strong>
+            <span>周一至周六 10:00 – 19:00</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>9一制作厂</h3>
+        <p>9一制作厂是一支以流程驱动的视觉创意制作团队，专注品牌短片、数字内容与视觉资产管理，用工业化协作方式稳定交付有质感的品牌影像。</p>
+      </div>
+      <div>
+        <h3>制作能力</h3>
+        <ul>
+          <li><a href="#services">品牌短片制作</a></li>
+          <li><a href="#services">数字内容生产</a></li>
+          <li><a href="#services">创意策划与脚本</a></li>
+          <li><a href="#services">后期制作中心</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解制作厂</h3>
+        <ul>
+          <li><a href="#process">标准化流程</a></li>
+          <li><a href="#works">作品案例</a></li>
+          <li><a href="#insights">行业观察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与合作</h3>
+        <ul>
+          <li><a href="#contact">预约制作</a></li>
+          <li><a href="#contact">项目合作邮箱</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 9一制作厂 · 保留所有权利</span>
+      <span>视觉创意制作 · 品牌短片 · 数字内容工厂</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "9一制作厂",
+  "alternateName": "9一视觉创意制作厂",
+  "url": "https://www.9yi-production.cn/",
+  "description": "9一制作厂专注品牌视觉创意制作，提供品牌短片、数字内容生产、创意策划与后期制作服务。",
+  "foundingDate": "2019",
+  "email": "studio@9yi-production.cn",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "城市创意园9号楼",
+    "addressCountry": "CN"
+  },
+  "knowsAbout": ["品牌短片制作", "数字内容生产", "视觉创意策划", "后期制作"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "9一制作厂官网",
+  "url": "https://www.9yi-production.cn/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.9yi-production.cn/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 标签筛选 */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var works = document.querySelectorAll('.work');
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (document.getElementById('caseSearch').value || '').trim().toLowerCase();
+    var visible = 0;
+    works.forEach(function(w){
+      var catOk = currentFilter === 'all' || w.getAttribute('data-cat') === currentFilter;
+      var kw = (w.getAttribute('data-keywords') || '') + ' ' + w.textContent;
+      var qOk = !q || kw.toLowerCase().indexOf(q) !== -1;
+      if(catOk && qOk){ w.classList.remove('hide'); visible++; }
+      else { w.classList.add('hide'); }
+    });
+    noResult.classList.toggle('show', visible === 0);
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 搜索反馈 */
+  var searchInput = document.getElementById('caseSearch');
+  var searchHint = document.getElementById('searchHint');
+  var searchBtn = document.getElementById('searchBtn');
+
+  function doSearch(fromButton){
+    var q = searchInput.value.trim();
+    applyFilter();
+    if(q){
+      searchHint.textContent = '正在按“' + q + '”筛选作品，可结合上方标签继续缩小范围。';
+      searchHint.classList.add('active');
+      document.getElementById('works').scrollIntoView({behavior:'smooth', block:'start'});
+      if(fromButton && noResult.classList.contains('show')){
+        showToast('没有匹配的作品，换个关键词试试');
+      }
+    } else {
+      searchHint.textContent = '可检索作品与观察栏目，试试“短片”“城市”“后期”。';
+      searchHint.classList.remove('active');
+    }
+  }
+  searchBtn.addEventListener('click', function(){ doSearch(true); });
+  searchInput.addEventListener('input', function(){
+    if(!searchInput.value.trim()){
+      searchHint.textContent = '可检索作品与观察栏目，试试“短片”“城市”“后期”。';
+      searchHint.classList.remove('active');
+    }
+    applyFilter();
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(true); }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      if(liked){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        countEl.textContent = Math.max(0, n - 1);
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        countEl.textContent = n + 1;
+        showToast('已收藏喜欢这件作品');
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制邮箱 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy') || '';
+      function done(){
+        showToast('邮箱已复制：' + text);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done).catch(function(){ fallback(); });
+      } else { fallback(); }
+      function fallback(){
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); done(); }
+        catch(err){ showToast('复制失败，请手动选择邮箱'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
